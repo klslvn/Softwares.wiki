@@ -1,4 +1,5 @@
 # Ansible
+Python is prerequisite
 pip install ansible #to install latest version of ansible
 
 # GIT
