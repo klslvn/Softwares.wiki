@@ -1,6 +1,6 @@
 Run --> winver #to determine windows version  
 ## Windows Installation
-### Using 
+### Using Linux Subsystem
 1. Control Panel --> Programs --> Turn Windows features on or off --> Enable "Windows Subsystem for Linux (Beta)"
 2. Restart
 3. Open command prompt and type bash
