@@ -1,0 +1,1 @@
+Run --> winver #to determine windows version
