@@ -1,6 +1,7 @@
 # Ansible
 Python is prerequisite  
-pip install ansible #to install latest version of ansible
+pip install ansible #to install latest version of ansible through PIP, offers multiple version installation  
+apt install ansible #to install ansible in Ubuntu  
 
 # GIT
 ## Windows installation
