@@ -30,4 +30,8 @@ Run --> winver #to determine windows version
             Search "openssl" --> Expand "Net" --> Unselect rows containing "openssl: A general purpose cryptography toolkit with TLS implementation" and "openssl-devel: A general purpose cryptography toolkit with TLS implementation (development)"  
             Search "curl" --> Expand "Net" --> Unselect row containing "curl: Multi-protocol file transfer tool"  
             Search "git" --> Expand "Devel" --> Unselect row containing "git: Distributed version control system"  
-    * 
+    * Open Cygwin  
+            easy_install-2.7 virtualenv  
+            virtualenv ENV_NAME  
+            source ENV_NAME/bin/activate
+              pip install git+https://github.com/ansible/ansible
