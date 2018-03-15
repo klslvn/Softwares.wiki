@@ -8,3 +8,7 @@ Run --> winver #to determine windows version
      * sudo apt-get -y install python-pip python-virtualenv libyaml-dev libffi-dev libssl-dev  
      * virtualenv ENV_NAME  
      * source ENV_NAME/bin/activate  
+            sudo apt-get install git python-dev
+            pip install --upgrade pip
+            pip install git+https://github.com/ansible/ansible
+            ansible all -i localhost, -c local -m ping
