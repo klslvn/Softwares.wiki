@@ -19,6 +19,3 @@ apt install ansible #to install ansible in Ubuntu
 12. Click "Install"
 ## Unix/Linux
 apt-get install git #Ubuntu have git by default
-
-# GitHub
-https://github.com/login - URL to be used to login to GITHUB to create a GIT repository
