@@ -20,7 +20,7 @@ Run --> winver #to determine windows version before installation
             "python2", "python2-devel", "python2-openssl", "python2-pip", "python2-setuptools" under "Python"  
             "gcc-core", "libtool", "make", "git" under "Devel"  
             "libffi-devel" under "Libs"  
-            "openssl", "openssl-devel", "curl" under Net  
+            "openssl", "openssl-devel", "curl" under "Net"  
     * Open Cygwin  
             easy_install-2.7 virtualenv  
             Follow "PIP installation"
