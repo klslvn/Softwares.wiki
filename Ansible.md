@@ -16,7 +16,7 @@ Run --> winver #to determine windows version before installation
 2. During installation follow below steps
      * Select 'Install from Internet'
      * Select 'Direct Connection' and select nearby mirror site
-     * Select Packages
+     * Select Packages  
             Search "python2" --> Expand "Python" --> Unselect "python2: Python 2 language interpreter"  
             Search "python2-devel" --> Expand "Python" --> Unselect "python2-devel: Python 2 language interpreter"  
             Search "python2-openssl" --> Expand "Python" --> Unselect "python2-openssl: Python OpenSSL bindings"  
@@ -29,7 +29,7 @@ Run --> winver #to determine windows version before installation
             Search "openssl" --> Expand "Net" --> Unselect "openssl: A general purpose cryptography toolkit with TLS implementation" and "openssl-devel: A general purpose cryptography toolkit with TLS implementation (development)"  
             Search "curl" --> Expand "Net" --> Unselect "curl: Multi-protocol file transfer tool"  
             Search "git" --> Expand "Devel" --> Unselect "git: Distributed version control system"  
-    * Open Cygwin
+    * Open Cygwin  
             easy_install-2.7 virtualenv  
             Follow "PIP installation"
 
@@ -41,10 +41,10 @@ apt install ansible
 ## PIP installation
 pip install --upgrade pip #to upgrade pip  
 1. virtualenv ENV_NAME
-2. source ENV_NAME/bin/activate
+2. source ENV_NAME/bin/activate  
           sudo apt-get install git python-dev #only if git and python-dev are needed  
           pip install ansible #to install ansible through PIP, offers multiple version installation  
-          (or)
+          (or)  
           pip install git+https://github.com/ansible/ansible #to install latest version of ansible  
 
 ## Post installation checks
