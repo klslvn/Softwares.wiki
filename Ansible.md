@@ -18,20 +18,20 @@ Run --> winver #to determine windows version
      * Select 'Install from Internet'  
      * Select 'Direct Connection' and select nearby mirror site  
      * Select Packages  
-            Search "python2" --> Expand "Python" --> Unselect row containing "python2: Python 2 language interpreter"  
-            Search "python2-devel" --> Expand "Python" --> Unselect row containing "python2-devel: Python 2 language interpreter"  
-            Search "python2-openssl" --> Expand "Python" --> Unselect row containing "python2-openssl: Python OpenSSL bindings"  
-            Search "python2-pip" --> Expand "Python" --> Unselect row containing "python2-pip: Python package installation tool"  
-            Search "python2-setuptools" --> Expand "Python" --> Unselect row containing "python2-setuptools: Python package management tool"  
-            Search "gcc-core" --> Expand "Devel" --> Unselect row containing "gcc-core: GNU Compiler Collection (C, OpenMP)"  
-            Search "libffi-devel" --> Expand "Libs" --> Unselect row containing "libffi-devel: Portable foreign function interface library"  
-            Search "libtool" --> Expand "Devel" --> Unselect row containing "libtool: Generic library support script"  
-            Search "make" --> Expand "Devel" --> Unselect row containing "make: The GNU version of the 'make' utility"  
-            Search "openssl" --> Expand "Net" --> Unselect rows containing "openssl: A general purpose cryptography toolkit with TLS implementation" and "openssl-devel: A general purpose cryptography toolkit with TLS implementation (development)"  
-            Search "curl" --> Expand "Net" --> Unselect row containing "curl: Multi-protocol file transfer tool"  
-            Search "git" --> Expand "Devel" --> Unselect row containing "git: Distributed version control system"  
+            Search "python2" --> Expand "Python" --> Unselect "python2: Python 2 language interpreter"  
+            Search "python2-devel" --> Expand "Python" --> Unselect "python2-devel: Python 2 language interpreter"  
+            Search "python2-openssl" --> Expand "Python" --> Unselect "python2-openssl: Python OpenSSL bindings"  
+            Search "python2-pip" --> Expand "Python" --> Unselect "python2-pip: Python package installation tool"  
+            Search "python2-setuptools" --> Expand "Python" --> Unselect "python2-setuptools: Python package management tool"  
+            Search "gcc-core" --> Expand "Devel" --> Unselect "gcc-core: GNU Compiler Collection (C, OpenMP)"  
+            Search "libffi-devel" --> Expand "Libs" --> Unselect "libffi-devel: Portable foreign function interface library"  
+            Search "libtool" --> Expand "Devel" --> Unselect "libtool: Generic library support script"  
+            Search "make" --> Expand "Devel" --> Unselect "make: The GNU version of the 'make' utility"  
+            Search "openssl" --> Expand "Net" --> Unselect "openssl: A general purpose cryptography toolkit with TLS implementation" and "openssl-devel: A general purpose cryptography toolkit with TLS implementation (development)"  
+            Search "curl" --> Expand "Net" --> Unselect "curl: Multi-protocol file transfer tool"  
+            Search "git" --> Expand "Devel" --> Unselect "git: Distributed version control system"  
     * Open Cygwin  
             easy_install-2.7 virtualenv  
             virtualenv ENV_NAME  
-            source ENV_NAME/bin/activate
-              pip install git+https://github.com/ansible/ansible
+            source ENV_NAME/bin/activate  
+              pip install git+https://github.com/ansible/ansible  
