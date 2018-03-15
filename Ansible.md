@@ -28,16 +28,22 @@ Run --> winver #to determine windows version before installation
 ## Unix / Linux installation
 ### Ubuntu
 apt upgrade  
-apt install ansible  
+apt install ansible 
+### Ubuntu with personal package archive
+apt install software-properties-common  
+apt-add-repository ppa:ansible/ansible  
+### Ubuntu with pip
+apt-get update
+apt-get install python-minimal virtualenv python-dev build-essentials
 
 ## PIP installation
 pip install --upgrade pip #to upgrade pip  
 1. virtualenv ENV_NAME
 2. source ENV_NAME/bin/activate  
           sudo apt-get install git python-dev #only if git and python-dev are needed  
-          pip install ansible #to install ansible through PIP, offers multiple version installation  
+          pip install ansible #to install latest stable version of ansible, offers multiple version installation  
           (or)  
-          pip install git+https://github.com/ansible/ansible #to install latest version of ansible  
+          pip install git+https://github.com/ansible/ansible #to install latest developer version of ansible  
 
 ## Post installation checks
 ansible all -i localhost, -c local -m ping
