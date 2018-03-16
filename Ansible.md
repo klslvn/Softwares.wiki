@@ -43,7 +43,7 @@ git clone git://github.com/ansible/ansible.git
 make rpm  
 rpm -Uvh RPM_FILE  
 ### RHEL with EPEL
-
+yum install epel-release  
 
 ## PIP installation
 pip install --upgrade pip #to upgrade pip  
