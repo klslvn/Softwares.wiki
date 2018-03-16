@@ -45,9 +45,13 @@ rpm -Uvh RPM_FILE
 ### RHEL with EPEL - Not working as epel-release couldn't be installed
 yum install _**epel-release**_  
 yum install ansible  
+### RHEL with pip
+yum groupinstall 'Development Tools'  
+yum install python-virtualenv libffi-devel openssl-devel python-cffi PyYAML  
 
 ## PIP installation
 pip install --upgrade pip #to upgrade pip  
+pip install --upgrade setuptools #to upgrade setuptools  
 1. virtualenv ENV_NAME
 2. source ENV_NAME/bin/activate  
           sudo apt-get install git python-dev #only if git and python-dev are needed  
@@ -56,4 +60,4 @@ pip install --upgrade pip #to upgrade pip
           pip install git+https://github.com/ansible/ansible #to install latest developer version of ansible  
 
 ## Post installation checks
-ansible all -i localhost, -c local -m ping
+ansible all -i localhost, -c local -m ping  
