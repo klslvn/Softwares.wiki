@@ -21,9 +21,9 @@ Run --> winver #to determine windows version before installation
             "gcc-core", "libtool", "make", "git" under "Devel"  
             "libffi-devel" under "Libs"  
             "openssl", "openssl-devel", "curl" under "Net"  
-    * Open Cygwin  
-            easy_install-2.7 virtualenv  
-            Follow "PIP installation"
+3. Open Cygwin  
+    *  easy_install-2.7 virtualenv  
+    *  Follow "PIP installation"
 
 ## Unix / Linux installation
 ### Ubuntu
@@ -33,8 +33,9 @@ apt install ansible
 apt install software-properties-common  
 apt-add-repository ppa:ansible/ansible  
 ### Ubuntu with pip
-apt-get update
-apt-get install python-minimal virtualenv python-dev build-essentials
+apt-get update  
+apt-get install python-minimal virtualenv python-dev build-essentials  
+Follow "PIP installation"
 
 ## PIP installation
 pip install --upgrade pip #to upgrade pip  
