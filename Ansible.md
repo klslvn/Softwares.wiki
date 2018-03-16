@@ -36,9 +36,9 @@ apt-add-repository ppa:ansible/ansible
 apt-get update  
 apt-get install python-minimal virtualenv python-dev build-essential  
 Follow "PIP installation"  
-### RedHat / CentOS
+### RedHat / CentOS - Not working as asciidoc couldn't be installed
 yum update  
-yum install asciidoc python-jinja2 PyYAML git python-setuptools rpm-build python2-devel  python-paramiko python-six python2-cryptography sshpass  
+yum install **_asciidoc_** python-jinja2 PyYAML git python-setuptools rpm-build python2-devel  python-paramiko python-six python2-cryptography sshpass  
 git clone git://github.com/ansible/ansible.git  
 make rpm  
 rpm -Uvh RPM_FILE  
