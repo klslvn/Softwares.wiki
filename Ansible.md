@@ -42,8 +42,8 @@ yum install **_asciidoc_** python-jinja2 PyYAML git python-setuptools rpm-build 
 git clone git://github.com/ansible/ansible.git  
 make rpm  
 rpm -Uvh RPM_FILE  
-### RHEL with EPEL
-yum install epel-release  
+### RHEL with EPEL - Not working as epel-release couldn't be installed
+yum install _**epel-release**_  
 
 ## PIP installation
 pip install --upgrade pip #to upgrade pip  
