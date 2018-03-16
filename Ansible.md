@@ -44,6 +44,7 @@ make rpm
 rpm -Uvh RPM_FILE  
 ### RHEL with EPEL - Not working as epel-release couldn't be installed
 yum install _**epel-release**_  
+yum install ansible  
 
 ## PIP installation
 pip install --upgrade pip #to upgrade pip  
