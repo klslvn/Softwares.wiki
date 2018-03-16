@@ -34,8 +34,16 @@ apt install software-properties-common
 apt-add-repository ppa:ansible/ansible  
 ### Ubuntu with pip
 apt-get update  
-apt-get install python-minimal virtualenv python-dev build-essentials  
-Follow "PIP installation"
+apt-get install python-minimal virtualenv python-dev build-essential  
+Follow "PIP installation"  
+### RedHat / CentOS
+yum update  
+yum install asciidoc python-jinja2 PyYAML git python-setuptools rpm-build python2-devel  python-paramiko python-six python2-cryptography sshpass  
+git clone git://github.com/ansible/ansible.git  
+make rpm  
+rpm -Uvh RPM_FILE  
+### RHEL with EPEL
+
 
 ## PIP installation
 pip install --upgrade pip #to upgrade pip  
