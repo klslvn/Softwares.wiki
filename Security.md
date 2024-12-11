@@ -1,0 +1,1 @@
+HTTPS - Server send public certificate, client encrypts the data, server decrypts the data.
