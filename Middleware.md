@@ -6,3 +6,6 @@ JBOSS runs on JDK.
 
 Web container serves servlets and JSP.<br>
 EJB container serves EJBs and web services.
+
+JMX cannot be integrated with other applications.<br>
+JMS can be integrated with other applications.
