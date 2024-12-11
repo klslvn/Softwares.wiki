@@ -1,2 +1,8 @@
-Web servers serve static content.
+Web servers serve static content.<br>
 Application servers serve dynamic content.
+
+Tomcat runs on JRE.<br>
+JBOSS runs on JDK.
+
+Web container serves servlets and JSP.<br>
+EJB container serves EJBs and web services.
