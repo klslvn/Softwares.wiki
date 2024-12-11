@@ -12,3 +12,6 @@ JMS can be integrated with other applications.
 
 Tomcat needs standard edition.<br>
 WLP is tomcat with enterprise support.
+
+# httpd
+/var/www/html is referred
