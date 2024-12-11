@@ -11,7 +11,7 @@ Contingency plan - course of action to a future event that may or may not occur.
 UID is the user ID.
 
 ### Files
-/etc/resolv.conf to refer to the DNS server.
+/etc/resolv.conf to refer to the DNS server<br>
 /etc/hostname to refer to the name of the host.
 
 ### Trivia
