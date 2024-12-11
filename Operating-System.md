@@ -1,3 +1,7 @@
+### Definition
+Topology - schematic representation of a network including its nodes and connecting lines.<br>
+Protocol - rules and conventions for communication between network devices.
+
 ### Environment Variables
 UID is the user ID.
 
