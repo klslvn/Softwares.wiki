@@ -2,12 +2,19 @@ LAN protocols - Ethernet, Fast Ethenet, Gig Ethernet, WiFi, FDDI, ATM.<br>
 WAN protocols - X.25, Frame relay, ISDN, DSL.
 
 Network devices - Hub, Switch, Router, NIC.<br>
-Switch uses MAC addresses.<br>
-Router uses IP.
+Switch uses MAC address.<br>
+Router uses IP to connect within the network.<br>
+Bridge - to connect different networks.<br>
 
 ### IP address class
-Class A - First bit of first octet is 0.
-Class B - First 2 bits of first octet are 10.
-Class C - First 3 bits of first octet are 110.
-Class D - First 4 bits of first octet are 1110.
+Class A - First bit of first octet is 0.<br>
+Class B - First 2 bits of first octet are 10.<br>
+Class C - First 3 bits of first octet are 110.<br>
+Class D - First 4 bits of first octet are 1110.<br>
+Class E - First 4 bits of first octet are 1111.
 
+DNS converts domain to IP.<br>
+ARP converts MAC address to IP.
+
+UDP - Connectionless service, no guaranteed delivery, not sequential.<br>
+TCP - Connection oriented service, guaranteed delivery through ack, sequential.
