@@ -12,6 +12,7 @@ UID is the user ID.
 
 ### Files
 /etc/resolv.conf to refer to the DNS server.
+/etc/hostname to refer to the name of the host.
 
 ### Trivia
 Only root can start any services within port 1024.<br>
