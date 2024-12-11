@@ -9,3 +9,6 @@ EJB container serves EJBs and web services.
 
 JMX cannot be integrated with other applications.<br>
 JMS can be integrated with other applications.
+
+Tomcat needs standard edition.<br>
+WLP is tomcat with enterprise support.
