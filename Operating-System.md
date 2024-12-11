@@ -10,6 +10,9 @@ Contingency plan - course of action to a future event that may or may not occur.
 ### Environment Variables
 UID is the user ID.
 
+### Files
+/etc/resolv.conf to refer to the DNS server.
+
 ### Trivia
 Only root can start any services within port 1024.<br>
 
