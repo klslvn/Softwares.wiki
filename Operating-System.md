@@ -21,3 +21,7 @@ File name can start with an underscore.<br>
 Variable name cannot start with an underscore.
 
 % in sudoers file is a group.
+
+| Attribute | Windows | Linux |
+|:---|:---|:---|
+|Value|%VARIABLE%|$VARIABLE|
