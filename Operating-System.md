@@ -4,7 +4,7 @@ Protocol - rules and conventions for communication between network devices.<br>
 Packet - basic unit of information in a network transmission.<br>
 Authentication - process of identifying an individual.<br>
 Authorization - process of giving permissions.<br>
-Vulnerability - flaw in a system that can leave it open to attack.
+Vulnerability - flaw in a system that can leave it open to attack.<br>
 Contingency plan - course of action to a future event that may or may not occur.
 
 ### Environment Variables
