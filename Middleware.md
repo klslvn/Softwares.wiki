@@ -15,3 +15,6 @@ WLP is tomcat with enterprise support.
 
 # httpd
 /var/www/html is referred
+
+# tomcat
+Servlet container
