@@ -38,13 +38,31 @@ Servlet container
 
 # WAS
 ## Trivia
+Flexible management (manage cells and apps using an admin agent) since v7<br>
 Liberty profile since v8<br>
+Intelligent management (to configure active / passive deployment manager), Intelligent runtime provisioning (start server components which are needed) since v8.5<br>
 Cloud support since v9<br>
-Intelligent management since v8.5<br>
 Base version cannot be used for clusters, licensed, unlimited CPU<br>
 Express version is unlicensed, 2 CPU<br>
-Network Deployment version - cluster support, Intelligent management, LDAP support, Tivoli Access Manager support, Edge components support, Deployment manager, Web services gateway, Node agent<br>
+Network Deployment version - cluster support, Intelligent , LDAP support, Tivoli Access Manager support, Edge components support, Deployment manager, Web services gateway, Node agent<br>
 Liberty profile used for lightweight admin<br>
 Architecture can be standalone / federated<br>
 Admin Mbeans reads/amends the XML configuration file<br>
-Profiles - set of files that represents configuration
+Profiles - set of files that represents configuration. Atleast 1 is mandatory<br>
+Profile type - cell, management, application server, custom<br>
+Deployment manager manages node agents<br>
+Cell contains 1 deployment manager<br>
+Creating a deployment manager creates a cell<br>
+Node - logical grouping of application server, cannot span more than 1 physical box<br>
+Application server will run even if deployment manager and node agents are down.
+Managed nodes use node agents to manage the web server<br>
+Unmanaged nodes use IBM Http Server Adin service to manage the web server.
+## Directory / Files
+WAS_HOME/AppServer/profiles<br>
+WAS_HOME/AppServer/profiles/PROFILE/config/cells/CELL/nodes/NODE<br>
+WAS_HOME/AppServer/bin/startServer to start the server<br>
+WAS_HOME/AppServer/bin/stopServer to stop the server<br>
+WAS_HOME/AppServer/bin/serverStatus to check the status of the server<br>
+WAS_HOME/AppServer/bin/versionInfo to see the version details<br>
+WAS_HOME/AppServer/bin/ProfileManagement/WCT/wct.sh to customize Toolbox
+WAS_HOME/Plugins/config/WEBSERVER/plugin-cfg.xml is the config file for web server.
