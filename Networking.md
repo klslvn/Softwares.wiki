@@ -19,5 +19,10 @@ ARP converts MAC address to IP.
 UDP - Connectionless service, no guaranteed delivery, not sequential.<br>
 TCP - Connection oriented service, guaranteed delivery through ack, sequential.
 
-TCP have information about ports<br>
-IP have information about IP address.
+TCP header have information about ports<br>
+IP header have information about IP address<br>
+Ethernet header have information about MAC address
+
+Frame container Ethernet header. Ethernet contains IP header. IP contains TCP header. TCP contains TLS header.
+
+3 way handshake - SYN, SYN ACK, ACK.
