@@ -18,3 +18,6 @@ ARP converts MAC address to IP.
 
 UDP - Connectionless service, no guaranteed delivery, not sequential.<br>
 TCP - Connection oriented service, guaranteed delivery through ack, sequential.
+
+TCP have information about ports<br>
+IP have information about IP address.
