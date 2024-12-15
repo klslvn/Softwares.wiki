@@ -13,6 +13,9 @@ Class C - First 3 bits of first octet are 110.<br>
 Class D - First 4 bits of first octet are 1110.<br>
 Class E - First 4 bits of first octet are 1111.
 
+### Ports
+53 UDP is used by DNS.
+
 DNS converts domain to IP.<br>
 ARP converts MAC address to IP.
 
@@ -26,3 +29,5 @@ Ethernet header have information about MAC address
 Frame container Ethernet header. Ethernet contains IP header. IP contains TCP header. TCP contains TLS header.
 
 3 way handshake - SYN, SYN ACK, ACK.
+
+Name server should be updated at the domain registrar.
