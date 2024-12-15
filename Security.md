@@ -6,7 +6,8 @@ HTTPS 443 - Server send certificate (contains public key), client encrypts the d
 TLS - encryption of application data<br>
 Signature is an encrypted hash made by the private key<br>
 Subject name and Issuer name are the same in root CA<br>
-Intermediate CA is signed by the private key of the root CA
+Intermediate CA is signed by the private key of the root CA<br>
+Cipher suite contains protocol, secure key generation algorithm, data encryption algorithm, hash creation algorithm
 
 AES - Symmetric Encryption<br>
 RSA - Asymmetric Encryption.
