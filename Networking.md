@@ -34,6 +34,7 @@ Name server should be updated at the domain registrar.
 
 A record points domain to an IPv4 address<br>
 AAAA record points domain to an IPv6 address<br>
-TXT record can be used for HTTP verification
+TXT record is used for HTTP verification<br>
+MX record is used for mail exchange
 
 Let's encrypt supports only domain validation<br>
