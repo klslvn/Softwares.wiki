@@ -1,0 +1,1 @@
+Browsers will download the intermediate certificates if domain certificate have reference to intermediate certificate URL
