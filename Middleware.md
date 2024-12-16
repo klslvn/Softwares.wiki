@@ -38,7 +38,9 @@ Server blocks to configure multiple websites, enabled by default
 /var/www/DOMAIN/html directory is referred<br>
 /etc/nginx/sites-available/DOMAIN has server blocks<br>
 /etc/nginx/sites-enabled/DOMAIN is used<br>
-ssl_password_file contains information to decrypt the private key
+ssl_password_file contains information to decrypt the private key<br>
+$request_uri indicates the remaining part of the request<br>
+return 301 https://DOMAIN$request_uri to redirect to https, to be specified in the server block.
 
 # tomcat
 Servlet container
