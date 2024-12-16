@@ -39,6 +39,7 @@ TXT record is used for HTTP verification<br>
 MX record is used for mail exchange
 
 Let's encrypt supports only domain validation<br>
+Domain control validation is done by adding a CNAME record
 
 Edge certificate used between browser and reverse proxy<br>
 Origin certificate used between reverse proxy and web server
