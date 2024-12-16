@@ -31,7 +31,13 @@ Data source used to connect to database<br>
 Connection factory used to connect to resources other than databases
 
 # httpd
-/var/www/html is referred
+/var/www/html is referred<br>
+Server blocks to configure multiple websites, enabled by default
+
+# nginx
+/var/www/DOMAIN/html directory is referred<br>
+/etc/nginx/sites-available/DOMAIN has server blocks<br>
+/etc/nginx/sites-enabled/DOMAIN is used
 
 # tomcat
 Servlet container
