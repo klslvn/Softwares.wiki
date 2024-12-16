@@ -2,7 +2,8 @@
 /etc/letsencrypt/live/DOMAIN directory contains cert.pem, chain.pem, fullchain.pem, privkey.pem<br>
 /etc/letsencrypt/renewal directory contains DOMAIN.conf<br>
 /etc/cron.d/certbot daemon runs twice a day and takes care of renewal<br>
-/var/log/letsencrypt/letsencrypt.log is the log file.
+/var/log/letsencrypt/letsencrypt.log is the log file<br>
+/etc/ssl contains DOMAIN.pem and DOMAIN.key
 
 # Trivia.
 Retina Scan > Iris Scan > Capacitive Fingerprint > Resistive Fingerprint<br>
