@@ -37,7 +37,8 @@ Server blocks to configure multiple websites, enabled by default
 # nginx
 /var/www/DOMAIN/html directory is referred<br>
 /etc/nginx/sites-available/DOMAIN has server blocks<br>
-/etc/nginx/sites-enabled/DOMAIN is used
+/etc/nginx/sites-enabled/DOMAIN is used<br>
+ssl_password_file contains information to decrypt the private key
 
 # tomcat
 Servlet container
