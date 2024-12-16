@@ -16,6 +16,7 @@ Class E - First 4 bits of first octet are 1111.
 ### Ports
 53 UDP is used by DNS.
 
+### Trivia
 DNS converts domain to IP.<br>
 ARP converts MAC address to IP.
 
@@ -38,3 +39,6 @@ TXT record is used for HTTP verification<br>
 MX record is used for mail exchange
 
 Let's encrypt supports only domain validation<br>
+
+Edge certificate used between browser and reverse proxy<br>
+Origin certificate used between reverse proxy and web server
