@@ -15,7 +15,8 @@ Subject name and Issuer name are the same in root CA<br>
 Intermediate CA is signed by the private key of the root CA<br>
 Cipher suite contains protocol, secure key generation algorithm, data encryption algorithm, hash creation algorithm<br>
 Root certificate is not sent as part of server response as these are shipped along OS<br>
-Certbot uses ACME protocol
+Certbot uses ACME protocol<br>
+CSR contains country, state, organization, organization unit, common name (domain), public key
 
 AES - Symmetric Encryption<br>
 RSA - Asymmetric Encryption.
