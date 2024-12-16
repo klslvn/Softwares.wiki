@@ -31,3 +31,6 @@ Frame container Ethernet header. Ethernet contains IP header. IP contains TCP he
 3 way handshake - SYN, SYN ACK, ACK.
 
 Name server should be updated at the domain registrar.
+
+A record points domain to an IPv4 address<br>
+AAAA record points domain to an IPv6 address
