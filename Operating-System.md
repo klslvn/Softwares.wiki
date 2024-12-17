@@ -25,3 +25,10 @@ Variable name cannot start with an underscore.
 | Attribute | Windows | Linux |
 |:---|:---|:---|
 |Value|%VARIABLE%|$VARIABLE|
+
+### Utilities
+
+| Package | Utilities |
+|:---|:---|
+|iputils-ping|ping|
+|procps|ps|
