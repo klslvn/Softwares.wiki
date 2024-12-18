@@ -5,6 +5,11 @@
 /var/log/letsencrypt/letsencrypt.log is the log file<br>
 /etc/ssl contains DOMAIN.pem and DOMAIN.key
 
+# Tools
+Microscanner, Trivy - checks package vulnerability<br>
+Sysdig Falco - monitors bad behaviors in the image<br>
+AppArmor, SELinux, Seccomp - changes security defaults
+
 # Trivia.
 Retina Scan > Iris Scan > Capacitive Fingerprint > Resistive Fingerprint<br>
 Fingerprint - hashes to verify the integrity of the certificate<br>
@@ -25,3 +30,5 @@ MD5 - 128 bit hash<br>
 SHA1 - 160 bit hash<br>
 SHA256 - 256 bit hash<br>
 SHA512 - 512 bit hash
+
+Dirty cow - kernel vulnerability
