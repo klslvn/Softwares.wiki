@@ -41,7 +41,7 @@ LIST.remove(ELEMENT) to remove the 1st occurrence of the element from the list<b
 LIST.append(ELEMENT) to add an element to the list<br>
 LIST.insert(INDEX, ELEMENT) to insert an element to the list at the mentioned index<br>
 LIST.pop() to remove the last element in the list and display it<br>
-LIST.pop(<N>) to remove an element in index N and display it<br>
+LIST.pop(N) to remove an element in index N and display it<br>
 LIST.reverse() to reverse the list elements and save it<br>
 LIST+[ELEMENT] to add an element to the list temporarily
 
