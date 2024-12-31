@@ -1,9 +1,6 @@
 Web servers serve static content.<br>
 Application servers serve dynamic content, Enterprise Edition.
 
-Tomcat runs on JRE.<br>
-JBOSS runs on JDK.
-
 Web container serves servlets and JSP.<br>
 EJB container serves EJBs and web services.
 
@@ -37,6 +34,9 @@ Server blocks to configure multiple websites, enabled by default
 # IIS
 ASP based application server
 
+# Jboss
+Runs on JDK
+
 # nginx
 /var/www/DOMAIN/html directory is referred<br>
 /etc/nginx/sites-available/DOMAIN has server blocks<br>
@@ -46,7 +46,8 @@ $request_uri indicates the remaining part of the request<br>
 return 301 https://DOMAIN$request_uri to redirect to https, to be specified in the server block.
 
 # tomcat
-Servlet container
+Servlet container<br>
+Runs on JRE
 
 # WAS
 ## Trivia
