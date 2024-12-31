@@ -34,6 +34,9 @@ Connection factory used to connect to resources other than databases
 /var/www/html is referred<br>
 Server blocks to configure multiple websites, enabled by default
 
+# IIS
+ASP based application server
+
 # nginx
 /var/www/DOMAIN/html directory is referred<br>
 /etc/nginx/sites-available/DOMAIN has server blocks<br>
