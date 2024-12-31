@@ -76,9 +76,10 @@ return statement is used by function to return the value<br>
 function name should start with lowercase. class name should start with uppercase<br>
 function in a class should've at least one argument<br>
 self is replaced by the actual object<br>
-__init__ is the default constructor and is called for every object created, used to inherit properties of a parent object<br>
+\_\_init\_\_ is the default constructor and is called for every object created, used to inherit properties of a parent object<br>
 Pass parent class as an argument to the child class<br>
 Overriding - Calling parent method with the same name in child<br>
 Overloading - Calling method with the same name but different arguments<br>
 In list referencing, changes in one list will impact the other<br>
-try, except, finally blocks are used for exception handling
+try, except, finally blocks are used for exception handling<br>
+Triple double / single quotes to initialize a multi-line string
