@@ -22,6 +22,8 @@ Variable name cannot start with an underscore.
 
 % in sudoers file is a group.
 
+Zombie process uses memory without users.
+
 | Attribute | Windows | Linux |
 |:---|:---|:---|
 |Value|%VARIABLE%|$VARIABLE|
