@@ -27,6 +27,8 @@ XA drivers support transaction recovery
 Data source used to connect to database<br>
 Connection factory used to connect to resources other than databases
 
+EJB - Session, Entity, Message driven.
+
 # httpd
 /var/www/html is referred<br>
 Server blocks to configure multiple websites, enabled by default
