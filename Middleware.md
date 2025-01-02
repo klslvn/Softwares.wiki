@@ -71,7 +71,7 @@ Creating a deployment manager creates a cell<br>
 Node - logical grouping of application server, cannot span more than 1 physical box<br>
 Application server will run even if deployment manager and node agents are down.
 Managed nodes use node agents to manage the web server<br>
-Unmanaged nodes use IBM Http Server Adin service to manage the web server.
+Unmanaged nodes use IBM Http Server Admin service to manage the web server.
 ## Directory / Files
 WAS_HOME/AppServer/profiles<br>
 WAS_HOME/AppServer/profiles/PROFILE/config/cells/CELL/nodes/NODE<br>
