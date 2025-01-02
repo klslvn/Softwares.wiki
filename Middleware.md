@@ -59,7 +59,7 @@ Intelligent management (to configure active / passive deployment manager), Intel
 Cloud support since v9<br>
 Base version cannot be used for clusters, licensed, unlimited CPU<br>
 Express version is unlicensed, 2 CPU<br>
-Network Deployment version - cluster support, Intelligent , LDAP support, Tivoli Access Manager support, Edge components support, Deployment manager, Web services gateway, Node agent<br>
+Network Deployment version - cluster support, Intelligent Management, LDAP support, Tivoli Access Manager support, Edge components support, Deployment manager, Web services gateway, Node agent<br>
 Liberty profile used for lightweight admin<br>
 Architecture can be standalone / federated<br>
 Admin Mbeans reads/amends the XML configuration file<br>
