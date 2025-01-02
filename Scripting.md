@@ -51,8 +51,10 @@ DICTIONARY.keys() to display the keys of a dictionary<br>
 DICTIONARY.values() to display the values of a dictionary<br>
 DICTIONARY.items() to display the key value pairs of a dictionary<br>
 DICTIONARY.pop('KEY') to remove the associated key value pair and display the value of the key<br>
-DICTIONARY.clear() to clear all the key value pairs of a dictionary.
+DICTIONARY.clear() to clear all the key value pairs of a dictionary
 
+sys.maxsize - to display the maximum value of an integer<br>
+sys.float_info.max - to display the maximum value of a float
 ## Keywords
 del DICTIONARY[“KEY”] to remove the key value pair<br>
 global VARIABLE to refer to a variable before changing it<br>
