@@ -16,7 +16,8 @@ UID is the user ID.
 
 ### Special variables
 % in sudoers file is a group<br>
-!$ - Event designator - last argument in the previous executed command.
+!$ - Event designator - last argument in the previous executed command<br>
+&> - to redirect both standard output and standard error.
 
 ### Trivia
 Only root can start any services within port 1024.<br>
