@@ -1,5 +1,6 @@
 LAN protocols - Ethernet, Fast Ethenet, Gig Ethernet, WiFi, FDDI, ATM.<br>
-WAN protocols - X.25, Frame relay, ISDN, DSL.
+WAN protocols - X.25, Frame relay, ISDN, DSL<br>
+Routing protocol - IGRP, EIGRP.
 
 Network devices - Hub, Switch, Router, NIC.<br>
 Switch uses MAC address.<br>
