@@ -45,3 +45,6 @@ Domain control validation is done by adding a CNAME record
 
 Edge certificate used between browser and reverse proxy<br>
 Origin certificate used between reverse proxy and web server
+
+ip_hash - subsequent request from users will be sent to the same server<br>
+X-Forward - helps in identifying source IP
