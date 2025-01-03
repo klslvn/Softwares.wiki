@@ -14,13 +14,15 @@ UID is the user ID.
 /etc/resolv.conf to refer to the DNS server<br>
 /etc/hostname to refer to the name of the host.
 
+### Special variables
+% in sudoers file is a group<br>
+!$ - Event designator - last argument in the previous executed command.
+
 ### Trivia
 Only root can start any services within port 1024.<br>
 
 File name can start with an underscore.<br>
 Variable name cannot start with an underscore.
-
-% in sudoers file is a group.
 
 Zombie process uses memory without users.
 
