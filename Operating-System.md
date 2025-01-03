@@ -31,6 +31,12 @@ Zombie process uses memory without users.
 |:---|:---|:---|
 |Value|%VARIABLE%|$VARIABLE|
 
+|  | Fedora | Debian |
+|:---|:---|:---|
+|Package Manager|yum|apt|
+|System Manager|systemctl|service|
+
+
 ### Utilities
 
 | Package | Utilities |
