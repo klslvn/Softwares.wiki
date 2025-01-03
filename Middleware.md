@@ -31,7 +31,8 @@ EJB - Session, Entity, Message driven.
 
 # httpd
 /var/www/html is referred<br>
-Server blocks to configure multiple websites, enabled by default
+Server blocks to configure multiple websites, enabled by default<br>
+/etc/httpd - DocumentRoot
 
 # IIS
 ASP based application server
@@ -40,9 +41,11 @@ ASP based application server
 Runs on JDK
 
 # nginx
+## Directory / Files
 /var/www/DOMAIN/html directory is referred<br>
 /etc/nginx/sites-available/DOMAIN has server blocks<br>
 /etc/nginx/sites-enabled/DOMAIN is used<br>
+/etc/nginx/nginx.conf - server_name attribute (domain name)<br>
 ssl_password_file contains information to decrypt the private key<br>
 $request_uri indicates the remaining part of the request<br>
 return 301 https://DOMAIN$request_uri to redirect to https, to be specified in the server block.
