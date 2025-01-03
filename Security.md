@@ -31,4 +31,7 @@ SHA1 - 160 bit hash<br>
 SHA256 - 256 bit hash<br>
 SHA512 - 512 bit hash
 
-Dirty cow - kernel vulnerability
+Dirty cow - kernel vulnerability<br>
+
+Authentication - process of identifying an individual<br>
+Authorization - giving permissions
