@@ -32,7 +32,7 @@ EJB - Session, Entity, Message driven.
 # httpd
 /var/www/html is referred<br>
 Server blocks to configure multiple websites, enabled by default<br>
-/etc/httpd - DocumentRoot
+/etc/httpd - DocumentRoot<br>
 /etc/httpd/conf.d/ssl.conf
 
 # IIS
