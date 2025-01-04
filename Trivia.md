@@ -5,3 +5,4 @@ Browsers will download the intermediate certificates if domain certificate have 
 |:---|:---|
 |Redis|6379|
 |Postgres|5432|
+|etcd|2379|
