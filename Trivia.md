@@ -1,4 +1,5 @@
-Browsers will download the intermediate certificates if domain certificate have reference to intermediate certificate URL
+Browsers will download the intermediate certificates if domain certificate have reference to intermediate certificate URL<br>
+Token is passed in Authorization Bearer in the request header
 
 # Ports
 |Service|Port|
