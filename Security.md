@@ -21,10 +21,12 @@ Intermediate CA is signed by the private key of the root CA<br>
 Cipher suite contains protocol, secure key generation algorithm, data encryption algorithm, hash creation algorithm<br>
 Root certificate is not sent as part of server response as these are shipped along OS<br>
 Certbot uses ACME protocol<br>
-CSR contains country, state, organization, organization unit, common name (domain), public key
+CSR contains country, state, organization, organization unit, common name (domain), public key<br>
+&emsp;Organization - to determine the level of privilege the certificate has<br>
+&emsp;&emsp;system:masters - needed for admin cert
 
-AES - Symmetric Encryption<br>
-RSA - Asymmetric Encryption.
+AES - Symmetric Encryption - future connections<br>
+RSA - Asymmetric Encryption - to securely transfer the keys
 
 MD5 - 128 bit hash<br>
 SHA1 - 160 bit hash<br>
