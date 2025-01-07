@@ -37,6 +37,7 @@ Name server should be updated at the domain registrar.
 
 A record points domain to an IPv4 address<br>
 AAAA record points domain to an IPv6 address<br>
+CNAME record points one domain to another<br>
 TXT record is used for HTTP verification<br>
 MX record is used for mail exchange
 
