@@ -6,7 +6,8 @@ Token is passed in Authorization Bearer in the request header
 |:---|:---|
 |Redis|6379|
 |Postgres|5432|
-|etcd|2379|
+|etcd server|2379|
+|etcd client|2380|
 |kube-apiserver|6443|
 |kubelet|10250|
 |kube-scheduler|10259|
