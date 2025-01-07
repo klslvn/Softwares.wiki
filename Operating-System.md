@@ -12,7 +12,8 @@ UID is the user ID.
 
 ### Files
 /etc/resolv.conf to refer to the DNS server<br>
-/etc/hostname to refer to the name of the host.
+/etc/hostname to refer to the name of the host<br>
+/etc/nsswitch.conf - host lookup sequence
 
 ### Special variables
 % in sudoers file is a group<br>
@@ -25,7 +26,10 @@ Only root can start any services within port 1024.<br>
 File name can start with an underscore.<br>
 Variable name cannot start with an underscore.
 
-Zombie process uses memory without users.
+Zombie process uses memory without users<br>
+
+Name server - to identify the DNS server<br>
+Search server - to identify the host only by its name and not FQDN
 
 | Attribute | Windows | Linux |
 |:---|:---|:---|
