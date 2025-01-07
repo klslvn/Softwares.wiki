@@ -8,3 +8,6 @@ Token is passed in Authorization Bearer in the request header
 |Postgres|5432|
 |etcd|2379|
 |kube-apiserver|6443|
+|kubelet|10250|
+|kube-scheduler|10259|
+|kube-controller|10257|
