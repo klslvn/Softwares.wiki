@@ -34,6 +34,7 @@ Search server - to identify the host only by its name and not FQDN
 | Attribute | Windows | Linux |
 |:---|:---|:---|
 |Value|%VARIABLE%|$VARIABLE|
+|Network|NAT|Bridge|
 
 |  | Fedora | Debian |
 |:---|:---|:---|
