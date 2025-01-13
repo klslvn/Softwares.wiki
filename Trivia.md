@@ -1,6 +1,11 @@
 Browsers will download the intermediate certificates if domain certificate have reference to intermediate certificate URL<br>
 Token is passed in Authorization Bearer in the request header
 
+# Notation
+|Name|Property|
+|:---|:---|
+|MAC|16 hexadecimal|
+
 # Ports
 |Service|Port|
 |:---|:---|
