@@ -109,3 +109,13 @@ Overloading - Calling method with the same name but different arguments<br>
 In list referencing, changes in one list will impact the other<br>
 try, except, finally blocks are used for exception handling<br>
 Triple double / single quotes to initialize a multi-line string
+# Shell
+#! - Shebang, # - Sharp, ! - bang<br>
+VARIABLE=VALUE<br>
+${VARIABLE} or $VARIABLE - to retrieve the value
+## Trivia
+If you can read a file, you cannot execute it<br>
+Use a shell built-in wherever possible<br>
+Variable name can have letters, numbers, and underscores<br>
+File name can start with underscore. Variable name cannot start with an underscore<br>
+Variable name is case-sensitive
