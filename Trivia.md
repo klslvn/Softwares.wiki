@@ -12,3 +12,5 @@ Token is passed in Authorization Bearer in the request header
 |kubelet|10250|
 |kube-scheduler|10259|
 |kube-controller|10257|
+|http|80|
+|https|443|
