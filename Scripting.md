@@ -112,10 +112,16 @@ Triple double / single quotes to initialize a multi-line string
 # Shell
 #! - Shebang, # - Sharp, ! - bang<br>
 VARIABLE=VALUE<br>
-${VARIABLE} or $VARIABLE - to retrieve the value
+${VARIABLE} or $VARIABLE - to retrieve the value<br>
+-eq - equal - compares the variable's value as an integer<br>
+-ne - not equal<br>
+-lt - less than<br>
+-gt - greater than<br>
+-ge - greater than or equal
 ## Trivia
 If you can read a file, you cannot execute it<br>
 Use a shell built-in wherever possible<br>
 Variable name can have letters, numbers, and underscores<br>
 File name can start with underscore. Variable name cannot start with an underscore<br>
-Variable name is case-sensitive
+Variable name is case-sensitive<br>
+= is a string comparison operator in POSIX. == is a string comparison operator in bash
