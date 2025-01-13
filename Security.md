@@ -15,6 +15,7 @@ Retina Scan > Iris Scan > Capacitive Fingerprint > Resistive Fingerprint<br>
 Fingerprint - hashes to verify the integrity of the certificate<br>
 HTTPS 443 - Server send certificate (contains public key), client encrypts the data with public key, server decrypts the data with private key<br>
 TLS - encryption of application data<br>
+Encryption done before hashing<br>
 Signature is an encrypted hash made by the private key<br>
 Subject name and Issuer name are the same in root CA<br>
 Intermediate CA is signed by the private key of the root CA<br>
