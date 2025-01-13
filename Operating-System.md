@@ -21,7 +21,7 @@ UID is the user ID.
 &> - to redirect both standard output and standard error.
 
 ### Trivia
-UID os root user is 0<br>
+UID of root user is 0<br>
 Only root can start any services within port 1024<br>
 
 File name can start with an underscore.<br>
