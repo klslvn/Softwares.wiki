@@ -1,34 +1,27 @@
-Web servers serve static content.<br>
-Application servers serve dynamic content, Enterprise Edition.
-
-Web container serves servlets and JSP.<br>
-EJB container serves EJBs and web services.
-
-JMX cannot be integrated with other applications.<br>
-JMS can be integrated with other applications.
-
-Tomcat needs standard edition.<br>
+# Trivia
+Web servers serve static content<br>
+Application servers serve dynamic content, Enterprise Edition<br>
+Web container serves servlets and JSP<br>
+EJB container serves EJBs and web services<br>
+JMX cannot be integrated with other applications<br>
+JMS can be integrated with other applications<br>
+Tomcat needs standard edition<br>
 WLP is tomcat with enterprise support<br>
-
 Message broker transforms message / protocol<br>
-Servlets reads header in HTTP request and populates java bean
-
+Servlets reads header in HTTP request and populates java bean<br>
 Java client connects to EJB container through RMI<br>
 Web services client connects to a web service engine using SOAP over HTTP<br>
 Web services client connects to a messaging engine using SOAP over JMS<br>
 JMS client connects to the messaging engine over JMS<br>
-EJB container connects to database using JDBC
-
+EJB container connects to database using JDBC<br>
 Type 4 JDBC driver - thin - connects directly to the database using native protocol<br>
-Type 2 JDBC driver - thick - requires a database client
-
-XA drivers support transaction recovery
-
+Type 2 JDBC driver - thick - requires a database client<br>
+XA drivers support transaction recovery<br>
 Data source used to connect to database<br>
-Connection factory used to connect to resources other than databases
-
-EJB - Session, Entity, Message driven.
-
+Connection factory used to connect to resources other than databases<br>
+EJB - Session, Entity, Message driven<br>
+301 - Permanent redirect<br>
+302 - Temporary redirect
 # httpd
 /var/www/html is referred<br>
 Server blocks to configure multiple websites, enabled by default<br>
