@@ -8,7 +8,8 @@ Vulnerability - flaw in a system that can leave it open to attack.<br>
 Contingency plan - course of action to a future event that may or may not occur.
 
 ### Environment Variables
-UID is the user ID.
+UID is the user ID<br>
+PS1 is Prompt String
 
 ### Files
 /etc/resolv.conf to refer to the DNS server<br>
@@ -18,7 +19,7 @@ UID is the user ID.
 ### Special variables
 % in sudoers file is a group<br>
 !$ - Event designator - last argument in the previous executed command<br>
-&> - to redirect both standard output and standard error.
+&> - to redirect both standard output and standard error
 
 ### Trivia
 UID of root user is 0<br>
