@@ -33,6 +33,9 @@ Zombie process uses memory without users<br>
 Name server - to identify the DNS server<br>
 Search server - to identify the host only by its name and not FQDN
 
+Virtual Private Server share resources<br>
+Dedicated server has guaranteed resources
+
 | Attribute | Windows | Linux |
 |:---|:---|:---|
 |Value|%VARIABLE%|$VARIABLE|
