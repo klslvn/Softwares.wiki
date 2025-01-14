@@ -38,3 +38,6 @@ Dirty cow - kernel vulnerability<br>
 
 Authentication - process of identifying an individual<br>
 Authorization - giving permissions
+
+CBC - Encryption of the next packet depends on the previous packet<br>
+OCSP - to verify the validity of the certificate
