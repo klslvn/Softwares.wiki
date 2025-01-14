@@ -49,3 +49,5 @@ Origin certificate used between reverse proxy and web server
 
 ip_hash - subsequent request from users will be sent to the same server<br>
 X-Forward - helps in identifying source IP
+
+8.8.8.8 is the DNS server of Google
