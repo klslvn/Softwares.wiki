@@ -7,8 +7,8 @@ Token is passed in Authorization Bearer in the request header
 |MAC|16 hexadecimal|
 
 # Ports
-|Service|Port|
-|:---|:---|
+|Service|Port|Protocol|
+|:---|:---|:---|
 |Redis|6379|
 |Postgres|5432|
 |etcd server|2379|
@@ -19,3 +19,4 @@ Token is passed in Authorization Bearer in the request header
 |kube-controller|10257|
 |http|80|
 |https|443|
+|DNS|53|UDP|
