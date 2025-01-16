@@ -36,6 +36,8 @@ Search server - to identify the host only by its name and not FQDN
 Virtual Private Server share resources<br>
 Dedicated server has guaranteed resources
 
+Free BSD use tcsh<br>
+
 | Attribute | Windows | Linux |
 |:---|:---|:---|
 |Value|%VARIABLE%|$VARIABLE|
