@@ -109,6 +109,10 @@ Overloading - Calling method with the same name but different arguments<br>
 In list referencing, changes in one list will impact the other<br>
 try, except, finally blocks are used for exception handling<br>
 Triple double / single quotes to initialize a multi-line string
+# Ruby
+## Trivia
+puts - to print<br>
+#{VARIABLE} - to get a variable’s value
 # Shell
 #! - Shebang, # - Sharp, ! - bang<br>
 VARIABLE=VALUE<br>
