@@ -112,7 +112,8 @@ Triple double / single quotes to initialize a multi-line string
 # Ruby
 ## Trivia
 puts - to print<br>
-#{VARIABLE} - to get a variable’s value
+#{VARIABLE} - to get a variable’s value<br>
+Ruby gems - to extend the functionality of a ruby program
 # Shell
 #! - Shebang, # - Sharp, ! - bang<br>
 VARIABLE=VALUE<br>
