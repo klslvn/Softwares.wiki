@@ -42,6 +42,7 @@ Free BSD use tcsh<br>
 |:---|:---|:---|
 |Value|%VARIABLE%|$VARIABLE|
 |Network|NAT|Bridge|
+|Host file|C:/Windows/System32/drivers/etc/hosts|/etc/hosts|
 
 |  | Fedora | Debian |
 |:---|:---|:---|
