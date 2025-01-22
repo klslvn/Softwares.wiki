@@ -1,5 +1,6 @@
 # MySQL
-/etc/mysql/my.cnf - bind-address, server-id, log_bin.
+/etc/mysql/my.cnf - bind-address, server-id, log_bin<br>
+/var/lib/mysql - referred in container
 
 ## Queries
 create user ‘USER’@’%’ identified by ‘PASSWORD’;<BR>
