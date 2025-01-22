@@ -20,3 +20,4 @@ Token is passed in Authorization Bearer in the request header
 |http|80|
 |https|443|
 |DNS|53|UDP|
+|mysql|3306|
