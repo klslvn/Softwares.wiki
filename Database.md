@@ -17,4 +17,5 @@ show tables;<br>
 create table SCHEMA.TABLE (COLUMN DATATYPE(LENGTH));<br>
 insert into SCHEMA.TABLE values (‘VALUE’);<br>
 select * from SCHEMA.TABLE;<br>
-desc TABLE; - to see the table structure
+desc TABLE; - to see the table structure<br>
+delete from TABLE;
