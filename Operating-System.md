@@ -52,7 +52,8 @@ Free BSD use tcsh<br>
 
 ### Utilities
 
-| Package | Utilities |
-|:---|:---|
-|iputils-ping|ping|
-|procps|ps|
+| Package | Utilities | Comment
+|:---|:---|:---|
+|iputils-ping|ping||
+|procps|ps||
+|apt-transport-https||To connect to https|
