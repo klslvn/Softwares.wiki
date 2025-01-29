@@ -24,7 +24,8 @@ Root certificate is not sent as part of server response as these are shipped alo
 Certbot uses ACME protocol<br>
 CSR contains country, state, organization, organization unit, common name (domain), public key<br>
 &emsp;Organization - to determine the level of privilege the certificate has<br>
-&emsp;&emsp;system:masters - needed for admin cert
+&emsp;&emsp;system:masters - needed for admin cert<br>
+cgroup provide limitation on resource usage
 
 AES - Symmetric Encryption - future connections<br>
 RSA - Asymmetric Encryption - to securely transfer the keys
