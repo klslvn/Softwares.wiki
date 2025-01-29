@@ -8,7 +8,8 @@
 # Tools
 Microscanner, Trivy - checks package vulnerability<br>
 Sysdig Falco - monitors bad behaviors in the image<br>
-AppArmor, SELinux, Seccomp - changes security defaults
+AppArmor, SELinux, Seccomp - changes security defaults<br>
+Clair - open source project for static analysis of vulnerabilities in containers
 
 # Trivia.
 Retina Scan > Iris Scan > Capacitive Fingerprint > Resistive Fingerprint<br>
