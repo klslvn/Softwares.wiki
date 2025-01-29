@@ -1,3 +1,5 @@
+# InfluxDB
+open-source distributed time series database with no external dependencies
 # MySQL
 /etc/mysql/my.cnf - bind-address, server-id, log_bin<br>
 /var/lib/mysql - referred in container
